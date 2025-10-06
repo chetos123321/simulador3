@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: darkcyan;
+}
+
+h1 {
+  margin: 20px;
+}
+
+#map {
+  height: 500px; 
+  width: 100%;
+}
+.custom-info-control {
+  background: white;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.info-btn {
+  display: block;
+  text-align: center;
+  line-height: 26px;
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  text-decoration: none;
+  background: white;
+  border-bottom: 1px solid #ccc;
+}
+
+.info-btn:hover {
+  background: #f4f4f4;
+}
+
+.info-panel {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 8px;
+  width: 180px;
+  font-size: 13px;
+}
+
+.info-panel h4 {
+  margin: 0 0 5px;
+  text-align: center;
+}
+
+
+
